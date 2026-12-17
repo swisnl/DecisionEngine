@@ -9,7 +9,6 @@ engines that emulate the same primitives via structured output.
 
 [![PHP from Packagist](https://img.shields.io/packagist/php-v/swisnl/decision-engine.svg)](https://packagist.org/packages/swisnl/decision-engine)
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/swisnl/decision-engine.svg)](https://packagist.org/packages/swisnl/decision-engine)
-[![Buy us a tree](https://img.shields.io/badge/Treeware-%F0%9F%8C%B3-lightgreen.svg)](https://plant.treeware.earth/swisnl/decision-engine)
 [![Made by SWIS](https://img.shields.io/badge/%F0%9F%9A%80-made%20by%20SWIS-%230737A9.svg)](https://www.swis.nl)
 
 ```php
@@ -545,8 +544,6 @@ Please review [our security policy](SECURITY.md) on how to report security vulne
 ## License
 
 This package is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-
-This package is [Treeware](https://treeware.earth). If you use it in production, then we ask that you [**buy the world a tree**](https://plant.treeware.earth/swisnl/agents-sdk) to thank us for our work. By contributing to the Treeware forest you’ll be creating employment for local families and restoring wildlife habitats.
 
 ## SWIS :heart: Open Source
 
